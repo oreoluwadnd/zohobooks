@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  zoho-scraper:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: zoho-books-scraper
+    environment:
+      - HEADLESS=true
+      - WAIT_TIMEOUT=30
+      - LOG_LEVEL=INFO
+    volumes:
+      # Mount output directory to persist CSV files
+      - ./output:/app/output
+      # Mount logs directory to persist logs
+      - ./logs:/app/logs
+      # Optional: Mount .env file if you have one
+      - ./.env:/app/.env:ro
+    restart: "no"
+    # Allocate more memory if needed
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+        reservations:
+          memory: 512M
