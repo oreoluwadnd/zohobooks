@@ -1,0 +1,20 @@
+# Git ignore patterns
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+
+
+
+
+# Output files (keep structure but ignore generated files)
+output/*.csv
+!output/.gitkeep
+

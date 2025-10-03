@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "zoho-books-scraper"
+version = "0.1.0"
+description = "Production-grade web scraper for collecting Zoho Books invoices"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+playwright = "^1.49.1"
+pandas = "^2.3.3"
+python-dotenv = "^1.1.1"
+beautifulsoup4 = "^4.14.2"
+lxml = "^6.0.2"
+requests = "^2.32.5"
+colorama = "^0.4.6"
+setuptools = "^80.9.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "^23.0.0"
+flake8 = "^6.0.0"
+
+[tool.poetry.scripts]
+scrape = "src.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
