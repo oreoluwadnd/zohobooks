@@ -30,22 +30,11 @@
 - Status values needed case-insensitive comparison
 This diagnosis saved hours of trial-and-error debugging.
 
----
 
-## 4. HTML Structure Analysis
-**Prompt:** *[Provided actual HTML of a table row]* "What is this?"
-
-**How it helped:** By analyzing the real HTML structure from the page, the LLM confirmed:
-- The expected column structure was correct
-- All data fields were present in the HTML
-- The issue was in filtering logic, not extraction
-This concrete analysis prevented unnecessary refactoring of working code.
-
-
-## 5. User Experience Enhancement
+## 4. User Experience Enhancement
 **Prompt:** "Log the result in nice table form in the terminal when done"
 
-**How it helped:** Added visual feedback showing scraped results in a formatted table, making it easy to verify success at a glance without opening CSV files. Improved the demo-ability of the project for technical interviews.
+**How it helped:** Added visual feedback showing scraped results in a formatted table, making it easy to verify success at a glance without opening CSV files.
 
 ---
 
